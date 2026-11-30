@@ -6,7 +6,7 @@ Directly indexed from `resources/references/BasicProgramList.pdf`. Every problem
 
 ---
 
-## 📊 Phase Progress: 34 / 61 Solved
+## 📊 Phase Progress: 37 / 61 Solved
 
 ## 📋 Complete Program Index & Structure
 
@@ -46,9 +46,9 @@ Directly indexed from `resources/references/BasicProgramList.pdf`. Every problem
 | [**Program 32**](./Program%2032/) | Delete element from array in-place | `DeleteElementInPlace.java` | ✅ Solved |
 | [**Program 33**](./Program%2033/) | Search in array using recursion (`isInArray`) | `IsInArrayRecursion.java` | ✅ Solved |
 | [**Program 34**](./Program%2034/) | Remove duplicates from sorted array | `RemoveDuplicatesSortedArray.java` | ✅ Solved |
-| [**Program 35**](./Program%2035/) | Rotate array to right by $k$ steps | `RotateArrayRightKSteps.java` | ⏳ Pending |
-| [**Program 36**](./Program%2036/) | Rearrange digits to minimize value without leading zeros | `MinimizeNumberRearrangeDigits.java` | ⏳ Pending |
-| [**Program 37**](./Program%2037/) | Number of pairs with sum equal to $K$ | `PairSumCount.java` | ⏳ Pending |
+| [**Program 35**](./Program%2035/) | Rotate array to right by $k$ steps | `RotateArrayRightKSteps.java` | ✅ Solved |
+| [**Program 36**](./Program%2036/) | Rearrange digits to minimize value without leading zeros | `MinimizeNumberRearrangeDigits.java` | ✅ Solved |
+| [**Program 37**](./Program%2037/) | Number of pairs with sum equal to $K$ | `PairSumCount.java` | ✅ Solved |
 | [**Program 38**](./Program%2038/) | Check ascending order with minimum occurrence $\ge 3$ | `CheckAscendingMinOccurrenceThree.java` | ⏳ Pending |
 | [**Program 39**](./Program%2039/) | Maximum value of `nums[i] + nums[j]` with equal digit sums | `MaxSumWithEqualDigitSum.java` | ⏳ Pending |
 | [**Program 40**](./Program%2040/) | Transpose of 2D Matrix | `TransposeMatrix.java` | ⏳ Pending |
